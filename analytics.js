@@ -14,7 +14,11 @@
   var ID='G-CFS44TDN44', N='desbro_optout', s=location.search;
   if(s.indexOf('internal=0')>-1){document.cookie=N+'=; path=/; max-age=0';}
   else if(s.indexOf('internal=1')>-1){document.cookie=N+'=1; path=/; max-age=63072000; SameSite=Lax';}
-  if(document.cookie.indexOf(N+'=1')>-1){window['ga-disable-'+ID]=true;}
+  if(document.cookie.indexOf(N+'=1')>-1){
+    window['ga-disable-'+ID]=true;
+    // Renew on every visit: Safari caps script-set cookies at 7 days, so this keeps it alive.
+    document.cookie=N+'=1; path=/; max-age=63072000; SameSite=Lax';
+  }
 })();
 
 (()=>{
