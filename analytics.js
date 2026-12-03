@@ -7,6 +7,16 @@
 //    so each WhatsApp chat arrives showing where the lead came from.
 // 4. Sends whatsapp_click / call_click / email_click events to GA4.
 //    (PDF downloads are already recorded by GA4's built-in "file_download" event.)
+
+// Internal-traffic opt-out: visit any page with ?internal=1 to stop this browser sending
+// GA4 data (cookie, 2 years); ?internal=0 clears it. Must run before gtag.js is loaded below.
+(function(){
+  var ID='G-CFS44TDN44', N='desbro_optout', s=location.search;
+  if(s.indexOf('internal=0')>-1){document.cookie=N+'=; path=/; max-age=0';}
+  else if(s.indexOf('internal=1')>-1){document.cookie=N+'=1; path=/; max-age=63072000; SameSite=Lax';}
+  if(document.cookie.indexOf(N+'=1')>-1){window['ga-disable-'+ID]=true;}
+})();
+
 (()=>{
   const GA_ID='G-CFS44TDN44';
   const live=location.hostname==='desbrobiosciences.com'||location.hostname==='www.desbrobiosciences.com';
