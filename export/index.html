@@ -41,8 +41,10 @@
 .x-pack tr:last-child th,.x-pack tr:last-child td{border-bottom:0}
 .x-steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px;counter-reset:s}
 .x-steps li{border:1px solid var(--line);border-radius:14px;padding:20px;background:#fff;counter-increment:s;color:var(--ink);font-weight:500}
-.x-steps li::before{content:"0" counter(s);display:block;font-size:13px;font-weight:700;letter-spacing:1px;color:var(--green);margin-bottom:8px}
-.x-link{color:var(--green);font-weight:600}
+.x-steps li::before{content:"0" counter(s);display:block;font-size:13px;font-weight:700;letter-spacing:1px;color:var(--green-ink);margin-bottom:8px}
+.x-link{color:var(--green-ink);font-weight:600}
+/* product photos are 16:9; a 2:1 box squeezed the stapler against the top edge */
+.products .pimgs.one img{aspect-ratio:16/9}
 @media(max-width:860px){.x-steps{grid-template-columns:1fr 1fr}.x-cover{justify-self:center;max-width:320px}}
 @media(max-width:760px){.x-cover{max-width:230px;padding:10px;border-radius:16px}.x-cover span{font-size:12px;padding-top:8px}.x-two{grid-template-columns:1fr}
  .x-pack thead{display:none}.x-pack,.x-pack tbody,.x-pack tr,.x-pack th,.x-pack td{display:block;width:100%}
