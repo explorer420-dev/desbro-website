@@ -404,3 +404,11 @@ body.nav-open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45d
  .g-table tr{padding:14px 16px;border-bottom:1px solid var(--line)}.g-table th,.g-table td{border:0;padding:2px 0}
  .g-table td::before{content:attr(data-l)": ";color:var(--muted)}.g-prod tbody th{width:100%;color:var(--navy);font-weight:700}}
 .g-pl .pimgs.one img{aspect-ratio:16/9}
+.g-toc{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:72px;z-index:10}
+.g-toc .wrap{display:flex;gap:8px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.g-toc a{font-size:14px;font-weight:600;color:var(--navy);border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:var(--bg)}
+.g-toc a:hover{border-color:var(--navy)}
+.g-faqsec{padding:64px 0}
+.g-faqsec h2{font-size:clamp(22px,2.6vw,28px);color:var(--navy)}
+.g-faqsec .faq{max-width:860px}
+@media(max-width:860px){.g-toc{position:static}.g-toc .wrap{flex-wrap:nowrap;overflow-x:auto}.g-toc a{white-space:nowrap}}
